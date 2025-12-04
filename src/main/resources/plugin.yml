@@ -1,0 +1,10 @@
+name: survivalKojoStatsPlugin
+version: '1.0-SNAPSHOT'
+main: lobby.survivalKojoStatsPlugin.SurvivalKojoStatsPlugin
+api-version: '1.20'
+
+commands:
+  setWinner:
+    description: "統計用のコマンドプレイヤーの勝利数、敗北数をカウントする"
+  stats:
+    description: "プレイヤーの統計を取得できる。"
